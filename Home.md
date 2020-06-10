@@ -15,5 +15,12 @@ Check it out, it'll have neat info about our mod.
 ---
 ## Armor
 
+---
+## Wings
+
+---
+## Mounts
+
+---
 
 To be continued...
