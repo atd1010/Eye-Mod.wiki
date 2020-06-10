@@ -3,16 +3,17 @@
 Check it out, it'll have neat info about our mod.
 
 ---
-### Introduction
+## Introduction
 
 ---
-### Items
-<a href-"https://github.com/atd1010/Eye-Mod/wiki/Summons">Summons</a>
+## Items
+
+### [Summons](https://github.com/atd1010/Eye-Mod/wiki/Summons)
 ---
-### Bosses
+## Bosses
 
 ---
-### Armor
+## Armor
 
 
 To be continued...
