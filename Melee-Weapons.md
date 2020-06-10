@@ -1,4 +1,4 @@
-# Weapons
+# Melee Weapons
 
 ---
 ### Debug Stick
